@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rodrigo Ribas - Platform Engineering x AI</title>
+  <desc id="desc">Banner for GitHub profile: platform engineering and AI</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#0f1c2e"/>
+      <stop offset="100%" stop-color="#10241f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <circle cx="980" cy="80" r="160" fill="url(#glow)"/>
+  <circle cx="180" cy="300" r="120" fill="#0d9488" fill-opacity="0.08"/>
+
+  <g opacity="0.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="820" y="92" width="280" height="48" rx="10" fill="#111827" stroke="#334155" stroke-width="2"/>
+    <rect x="840" y="152" width="240" height="48" rx="10" fill="#111827" stroke="#334155" stroke-width="2"/>
+    <rect x="860" y="212" width="200" height="48" rx="10" fill="#111827" stroke="#0d9488" stroke-width="2"/>
+    <path d="M960 140 v12 M960 200 v12" stroke="#64748b" stroke-width="2"/>
+    <circle cx="900" cy="116" r="5" fill="#0d9488"/>
+    <circle cx="920" cy="116" r="5" fill="#38bdf8"/>
+    <circle cx="940" cy="116" r="5" fill="#94a3b8"/>
+    <text x="960" y="122" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">platform</text>
+    <text x="940" y="182" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">kubernetes · aws</text>
+    <text x="910" y="242" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">ai agents · llmops</text>
+  </g>
+
+  <text x="72" y="118" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" letter-spacing="4">RSRIBAS</text>
+  <text x="72" y="178" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="700">Rodrigo Ribas</text>
+  <rect x="72" y="198" width="72" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="248" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="600">Platform Engineering x AI</text>
+  <text x="72" y="286" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">Cloud Architect @ Inter · Brasil</text>
+</svg>
