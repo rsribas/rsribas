@@ -6,14 +6,14 @@ GitHub shows a special README when you create a **public** repository named exac
 
 ## After publish — recommended GitHub settings
 
-On https://github.com/rsribas:
+On https://github.com/settings/profile:
 
-1. **Bio** — `Platform Engineering × AI · Cloud Architect @ Inter`
-2. **Company** — `inter.co`
+1. **Bio** — `Platform Engineering × AI · Cloud Architect · AWS · Kubernetes`
+2. **Company** — leave empty
 3. **Location** — `Brasil`
 4. **Website** — `https://www.linkedin.com/in/rsribas` (until a personal site exists)
 5. **Social** — link LinkedIn
-6. **Pinned repos** — pin anything public that supports the brand (or create 1–2 small platform/AI artifacts next)
+6. **Pinned repos** — `asterisk-vozbox`, `aws-eks-platform-blueprint`
 
 ## What to adjust later
 

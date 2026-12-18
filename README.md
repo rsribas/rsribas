@@ -9,7 +9,7 @@
 
 # Rodrigo Ribas
 
-**Platform Engineering × AI · Cloud Architect @ [Inter](https://www.bancointer.com.br)**
+**Platform Engineering × AI · Cloud Architect · AWS · Kubernetes**
 
 Building internal platforms, cloud operating models, and AI-assisted delivery systems  
 that help engineering teams ship faster — with governance, cost, and reliability built in.
@@ -32,8 +32,6 @@ I work at the intersection of **platform engineering** and **applied AI**:
 - Use **AI agents and LLMOps patterns** to automate ops toil, accelerate delivery, and improve decision loops
 - Keep score on what matters in production: **reliability, cost, security, and speed**
 
-> Currently: **Cloud Architect** on the Cloud Services team at **Inter** — large-scale cloud & Kubernetes platforms for a digital bank.
-
 ---
 
 ## Focus areas
@@ -52,25 +50,23 @@ I work at the intersection of **platform engineering** and **applied AI**:
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,terraform,docker,linux,python,go,bash,prometheus,grafana,githubactions,git" alt="Core platform stack" />
+  <img src="https://skillicons.dev/icons?i=aws,kubernetes,terraform,docker,linux,python,bash,prometheus,grafana,githubactions,git,nodejs,vue,mysql" alt="Core platform stack" />
 </p>
 
 **Platform & cloud** — AWS · Kubernetes · Terraform · Docker · Linux · Networking · IAM  
 **Delivery** — GitHub Actions · GitOps · CI/CD · Policy as code  
 **Observability** — Prometheus · Grafana · OpenTelemetry · SLOs  
-**Languages** — Python · Go · Bash · TypeScript (when needed)  
-**AI / agents** — LLM APIs · RAG · agent tooling · Cursor / coding agents · evaluation loops  
+**Languages** — Python · TypeScript · Bash · Go (when needed)  
+**AI / agents** — LLM APIs · RAG · agent tooling · evaluation loops  
 
 ---
 
-## Selected signals
+## Public artifacts
 
-- **Cloud Architect @ Inter** — Cloud Services: architecture, governance, and operating models for cloud platforms at scale
-- **Kubernetes @ Inter** — Participated in public case discussions on the bank’s Kubernetes journey (governance & cost optimization) — [Kubicast #146](https://getup.io/blog/kubicast-146)
-- **AWS Certified Developer – Associate** — Active through Apr 2027
-- **Prior path** — Hands-on infrastructure, Linux platforms, cloud automation, and consulting (15+ years in technology)
-
-*More public case studies, talks, and open-source artifacts will land here as they become shareable.*
+| Project | Focus |
+| --- | --- |
+| [asterisk-vozbox](https://github.com/rsribas/asterisk-vozbox) | Full-stack telemarketing platform on Asterisk CDR (Node/TS, Vue 3, MySQL, Docker) |
+| [aws-eks-platform-blueprint](https://github.com/rsribas/aws-eks-platform-blueprint) | Reference Terraform + EKS + GitHub Actions golden path |
 
 ---
 
@@ -110,7 +106,6 @@ I'm interested in conversations about **platform engineering**, **cloud architec
 - LinkedIn: [linkedin.com/in/rsribas](https://www.linkedin.com/in/rsribas)
 - GitHub: [github.com/rsribas](https://github.com/rsribas)
 - Email: [rsribas@gmail.com](mailto:rsribas@gmail.com)
-- Company: [inter.co](https://www.bancointer.com.br)
 
 ---
 
@@ -119,7 +114,7 @@ I'm interested in conversations about **platform engineering**, **cloud architec
 
 <br/>
 
-**Engenharia de Plataforma × IA · Cloud Architect no Inter**
+**Engenharia de Plataforma × IA · Cloud Architect**
 
 Atuo na interseção entre **platform engineering** e **IA aplicada**: desenhar plataformas internas, modelos operacionais em cloud/Kubernetes e sistemas assistidos por IA que aceleram times de engenharia — com governança, custo e confiabilidade embutidos.
 
