@@ -17,7 +17,6 @@ that help engineering teams ship faster — with governance, cost, and reliabili
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rsribas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rsribas)
 [![GitHub](https://img.shields.io/badge/GitHub-rsribas-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rsribas)
 [![AWS](https://img.shields.io/badge/AWS-Certified_Developer-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://www.credly.com/badges/1621c4ef-446a-4554-a49a-40a6f0e6283a)
-[![Location](https://img.shields.io/badge/Based_in-Brasil-009C3B?style=for-the-badge)](https://github.com/rsribas)
 
 </div>
 

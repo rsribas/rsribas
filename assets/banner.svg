@@ -43,5 +43,5 @@
   <text x="72" y="178" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="700">Rodrigo Ribas</text>
   <rect x="72" y="198" width="72" height="4" rx="2" fill="url(#accent)"/>
   <text x="72" y="248" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="26" font-weight="600">Platform Engineering x AI</text>
-  <text x="72" y="286" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">Cloud Architect · AWS · Kubernetes · Brasil</text>
+  <text x="72" y="286" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">Cloud Architect · AWS · Kubernetes</text>
 </svg>
